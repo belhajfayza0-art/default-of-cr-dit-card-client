@@ -1,1 +1,1 @@
-# default-of-cr-dit-card-client
+# default-of-credit-card-client
